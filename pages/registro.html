@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear cuenta — Club de Tenis Morvedre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-icon"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span></span>
+          <span>
+            <span class="brand-title">Club de Tenis Morvedre</span>
+            <span class="brand-subtitle">Equipo Corexa</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a>
+          <a href="el-club.html">El club</a>
+          <a href="partidas.html">Partidas</a>
+          <a href="torneos.html">Torneos</a>
+          <a href="transparencia.html">Transparencia</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="acceder.html" class="btn btn-header">
+            <span class="material-symbols-outlined" aria-hidden="true">person</span><span>Acceder</span>
+          </a>
+          <button type="button" class="nav-toggle" data-nav-toggle aria-label="Abrir menú" aria-expanded="false">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="centered-main">
+      <section class="auth-card">
+        <div class="stack-sm">
+          <h1 class="title-lg">Crear cuenta</h1>
+          <p class="text-muted">Regístrate como jugador o alumno del Club de Tenis Morvedre.</p>
+        </div>
+
+        <form action="cuestionario-nivel.html" class="stack">
+          <label class="form-group">
+            <span class="form-label">Nombre completo</span>
+            <input type="text" required placeholder="Ej. Elena Vidal" class="form-control">
+          </label>
+
+          <label class="form-group">
+            <span class="form-label">Correo electrónico</span>
+            <input type="email" required placeholder="elena@correo.es" class="form-control">
+          </label>
+
+          <label class="form-group">
+            <span class="form-label">Contraseña</span>
+            <input type="password" required placeholder="Mínimo 8 caracteres" class="form-control">
+          </label>
+
+          <label class="form-group">
+            <span class="form-label">Confirmar contraseña</span>
+            <input type="password" required placeholder="Repite tu contraseña" class="form-control">
+          </label>
+
+          <button type="submit" class="btn btn-accent btn-block" style="margin-top: 0.5rem;">Crear cuenta</button>
+        </form>
+
+        <div class="auth-footer">
+          <p class="text-sm text-muted">
+            ¿Ya tienes cuenta?
+            <a href="acceder.html" class="fw-600" style="color: var(--primary); margin-left: 4px;">Inicia sesión</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-compact">
+        <span class="footer-brand">Club de Tenis Morvedre · Corexa</span>
+        <span class="footer-text">Tel / WhatsApp: 619 139 212 · ctenismorvedre@gmail.com</span>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partidas abiertas — Club de Tenis Morvedre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-icon"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span></span>
+          <span>
+            <span class="brand-title">Club de Tenis Morvedre</span>
+            <span class="brand-subtitle">Equipo Corexa</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a>
+          <a href="el-club.html">El club</a>
+          <a href="partidas.html" aria-current="page">Partidas</a>
+          <a href="torneos.html">Torneos</a>
+          <a href="transparencia.html">Transparencia</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="acceder.html" class="btn btn-header">
+            <span class="material-symbols-outlined" aria-hidden="true">person</span>
+            <span>Acceder</span>
+          </a>
+          <button type="button" class="nav-toggle" data-nav-toggle aria-label="Abrir menú" aria-expanded="false">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content main-padded" style="gap: 2rem;">
+
+      <div class="section-header" style="margin-bottom: 0;">
+        <div class="stack-sm">
+          <h1 class="title-xl">Partidas abiertas</h1>
+          <p class="text-muted">Encuentra rivales de tu nivel en las pistas de Internúcleos o crea una nueva partida.</p>
+        </div>
+        <button type="button" data-modal-open="modal-crear-partida" class="btn btn-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">add</span>
+          <span>Crear partida abierta</span>
+        </button>
+      </div>
+
+      <div role="alert" class="alert alert-warning">
+        <div class="row-wrap">
+          <span class="material-symbols-outlined" aria-hidden="true">warning</span>
+          <span>Dos partidas de este fin de semana tienen solo 1 plaza libre. Inscríbete antes de que se completen.</span>
+        </div>
+        <span class="badge badge-warning">Últimas plazas</span>
+      </div>
+
+      <section aria-label="Filtros de partidas" class="filter-bar">
+        <label class="form-group">
+          <span class="form-label">Nivel de juego</span>
+          <select class="form-control">
+            <option>Todos los niveles</option>
+            <option>Iniciación (1.5 - 2.5)</option>
+            <option>Intermedio (3.0 - 3.5)</option>
+            <option>Pre-competición / Corexa (4.0+)</option>
+          </select>
+        </label>
+
+        <label class="form-group">
+          <span class="form-label">Fecha</span>
+          <input type="date" value="2026-12-14" class="form-control">
+        </label>
+
+        <label class="form-group">
+          <span class="form-label">Modalidad</span>
+          <select class="form-control">
+            <option>Todas (Individual y Dobles)</option>
+            <option>Individual (2 jugadores)</option>
+            <option>Dobles (4 jugadores)</option>
+          </select>
+        </label>
+
+        <button type="button" class="btn btn-outline-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">filter_list</span>
+          <span>Aplicar filtros</span>
+        </button>
+      </section>
+
+      <section class="grid-3">
+        <article class="card card-between card-hover">
+          <div class="stack-sm">
+            <div class="row-between">
+              <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Intermedio · 3.5</span>
+              <span class="badge badge-warning"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>1 plaza libre</span>
+            </div>
+            <h2 class="title-md">Dobles tarde Internúcleos</h2>
+          </div>
+          <div class="stack-sm">
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>Sáb, 14 Dic · 18:00 - 19:30</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span>Pista 2 · Tenis quick</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">group</span>Organiza: Marta C. · Dobles</p>
+          </div>
+          <footer class="card-footer">
+            <span class="text-sm text-muted">3 / 4 jugadores</span>
+            <button type="button" data-modal-open="modal-inscripcion-ok" class="btn btn-accent">Apuntarme</button>
+          </footer>
+        </article>
+
+        <article class="card card-between card-hover">
+          <div class="stack-sm">
+            <div class="row-between">
+              <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Iniciación · 2.5</span>
+              <span class="badge badge-success"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>1 plaza libre</span>
+            </div>
+            <h2 class="title-md">Individual Escuela Adultos</h2>
+          </div>
+          <div class="stack-sm">
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>Dom, 15 Dic · 10:30 - 11:30</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span>Pista 1 · Tenis quick</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">person</span>Organiza: Javier R. · Individual</p>
+          </div>
+          <footer class="card-footer">
+            <span class="text-sm text-muted">1 / 2 jugadores</span>
+            <button type="button" data-modal-open="modal-inscripcion-ok" class="btn btn-accent">Apuntarme</button>
+          </footer>
+        </article>
+
+        <article class="card card-between card-hover">
+          <div class="stack-sm">
+            <div class="row-between">
+              <span class="badge badge-primary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Pre-competición · 4.5</span>
+              <span class="badge badge-success"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>2 plazas libres</span>
+            </div>
+            <h2 class="title-md">Entreno equipo Corexa</h2>
+          </div>
+          <div class="stack-sm">
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>Lun, 16 Dic · 19:30 - 21:00</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span>Pista 4 · Tenis quick</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">group</span>Organiza: Pablo Y. · Dobles</p>
+          </div>
+          <footer class="card-footer">
+            <span class="text-sm text-muted">2 / 4 jugadores</span>
+            <button type="button" data-modal-open="modal-inscripcion-ok" class="btn btn-accent">Apuntarme</button>
+          </footer>
+        </article>
+
+        <article class="card card-between card-hover">
+          <div class="stack-sm">
+            <div class="row-between">
+              <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Intermedio · 3.0</span>
+              <span class="badge badge-error"><span class="material-symbols-outlined" aria-hidden="true">block</span>Llena</span>
+            </div>
+            <h2 class="title-md">Partida social mediodía</h2>
+          </div>
+          <div class="stack-sm">
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>Mar, 17 Dic · 13:30 - 15:00</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span>Pista 3 · Tenis quick</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">group</span>Organiza: Lara M. · Dobles</p>
+          </div>
+          <footer class="card-footer">
+            <span class="text-sm text-muted">4 / 4 jugadores</span>
+            <button type="button" disabled class="btn btn-muted">Llena</button>
+          </footer>
+        </article>
+
+        <article class="card card-between card-hover">
+          <div class="stack-sm">
+            <div class="row-between">
+              <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Intermedio · 3.5</span>
+              <span class="badge badge-warning"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>1 plaza libre</span>
+            </div>
+            <h2 class="title-md">Individual reto ranking</h2>
+          </div>
+          <div class="stack-sm">
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>Mié, 18 Dic · 18:30 - 19:30</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span>Pista 1 · Tenis quick</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">person</span>Organiza: César V. · Individual</p>
+          </div>
+          <footer class="card-footer">
+            <span class="text-sm text-muted">1 / 2 jugadores</span>
+            <button type="button" data-modal-open="modal-inscripcion-ok" class="btn btn-accent">Apuntarme</button>
+          </footer>
+        </article>
+
+        <article class="card card-between card-hover">
+          <div class="stack-sm">
+            <div class="row-between">
+              <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Iniciación · 2.0</span>
+              <span class="badge badge-success"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>3 plazas libres</span>
+            </div>
+            <h2 class="title-md">Dobles iniciación</h2>
+          </div>
+          <div class="stack-sm">
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>Jue, 19 Dic · 20:00 - 21:00</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span>Pista 5 · Tenis quick</p>
+            <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">group</span>Organiza: Fernando F. · Dobles</p>
+          </div>
+          <footer class="card-footer">
+            <span class="text-sm text-muted">1 / 4 jugadores</span>
+            <button type="button" data-modal-open="modal-inscripcion-ok" class="btn btn-accent">Apuntarme</button>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+    <dialog id="modal-inscripcion-ok" class="modal">
+      <header class="modal-header">
+        <div class="row-wrap">
+          <span class="modal-icon modal-icon-success"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span></span>
+          <h2 class="title-md">Inscripción confirmada</h2>
+        </div>
+        <button type="button" data-modal-close aria-label="Cerrar" class="modal-close"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      </header>
+      <p class="modal-box modal-box-success">Te has apuntado correctamente a la partida en Internúcleos. Recibirás un aviso 2 horas antes del partido.</p>
+      <footer class="modal-footer">
+        <button type="button" data-modal-close class="btn btn-primary">Aceptar</button>
+      </footer>
+    </dialog>
+
+    <dialog id="modal-crear-partida" class="modal">
+      <header class="modal-header">
+        <h2 class="title-md">Crear partida abierta</h2>
+        <button type="button" data-modal-close aria-label="Cerrar" class="modal-close"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      </header>
+      <div class="stack" style="margin-bottom: 1.5rem;">
+        <label class="form-group">
+          <span class="form-label">Nivel requerido</span>
+          <select class="form-control">
+            <option>Intermedio (3.0 - 3.5)</option>
+            <option>Iniciación (1.5 - 2.5)</option>
+            <option>Pre-competición (4.0+)</option>
+          </select>
+        </label>
+        <label class="form-group">
+          <span class="form-label">Modalidad y pista</span>
+          <select class="form-control">
+            <option>Dobles · Pista 2 Tenis Quick</option>
+            <option>Individual · Pista 1 Tenis Quick</option>
+          </select>
+        </label>
+      </div>
+      <footer class="modal-footer">
+        <button type="button" data-modal-close class="btn btn-outline">Cancelar</button>
+        <button type="button" data-modal-close data-modal-open="modal-inscripcion-ok" class="btn btn-accent">Publicar partida</button>
+      </footer>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <span class="footer-brand">Club de Tenis Morvedre</span>
+          <p class="footer-text">Av. del Abogado Fausto Caruana s/n · Polideportivo Municipal de Sagunto (Internúcleos), 46500 Sagunto.</p>
+          <p class="footer-text">Tel / WhatsApp: 619 139 212 · ctenismorvedre@gmail.com</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-heading">Acceso rápido</span>
+          <a href="el-club.html" class="footer-link">El club</a>
+          <a href="partidas.html" class="footer-link">Partidas abiertas</a>
+          <a href="torneos.html" class="footer-link">Ver torneos</a>
+          <a href="contacto.html" class="footer-link">Contacto</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-heading">Transparencia y normativa</span>
+          <a href="transparencia.html" class="footer-link">Portal de Transparencia</a>
+          <a href="transparencia.html#documentos" class="footer-link">Cuentas anuales y subvenciones</a>
+          <a href="acceder.html" class="footer-link">Área personal</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

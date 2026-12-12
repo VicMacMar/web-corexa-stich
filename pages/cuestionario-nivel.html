@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuestionario de nivel — Club de Tenis Morvedre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-icon"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span></span>
+          <span>
+            <span class="brand-title">Club de Tenis Morvedre</span>
+            <span class="brand-subtitle">Equipo Corexa</span>
+          </span>
+        </a>
+        <span class="text-sm fw-600" style="color: var(--secondary);">Evaluación inicial de nivel</span>
+      </div>
+    </header>
+
+    <main class="centered-main">
+      <div class="quiz-card">
+
+        <div id="quiz-progress-wrap" class="stack-sm">
+          <div class="row-between">
+            <span id="step-label" class="text-sm fw-600" style="color: var(--primary);">Paso 1 de 3 · Experiencia y frecuencia</span>
+            <span id="step-pct" class="text-xs text-muted fw-600">33%</span>
+          </div>
+          <div class="progress-track">
+            <div id="step-bar" class="progress-fill" style="width: 33%;"></div>
+          </div>
+        </div>
+
+        <section id="step-1" class="quiz-step stack" style="gap: 1.25rem;">
+          <h1 class="title-lg">¿Cuánto tiempo llevas jugando al tenis?</h1>
+          <label class="form-group">
+            <span class="form-label">Años jugando</span>
+            <select id="q-years" class="form-control">
+              <option value="1">Menos de 1 año / Empezando</option>
+              <option value="2" selected>Entre 1 y 4 años</option>
+              <option value="3">Más de 4 años</option>
+            </select>
+          </label>
+          <label class="form-group">
+            <span class="form-label">Frecuencia semanal habitual</span>
+            <select id="q-freq" class="form-control">
+              <option value="1">Esporádica (1-2 veces al mes)</option>
+              <option value="2" selected>Regular (1-2 veces por semana)</option>
+              <option value="3">Intensa (3 o más veces por semana)</option>
+            </select>
+          </label>
+          <div style="display: flex; justify-content: flex-end; padding-top: 0.5rem;">
+            <button type="button" data-quiz-step="2" class="btn btn-primary">
+              <span>Siguiente paso</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="step-2" class="quiz-step stack hidden" style="gap: 1.25rem;">
+          <h1 class="title-lg">Golpes que dominas en pista</h1>
+          <p class="text-muted">Marca los golpes que ejecutas con consistencia durante un partido.</p>
+          <div class="grid-2" style="gap: 0.75rem;">
+            <label class="quiz-check"><input type="checkbox" checked><span class="form-label">Derecha y revés en peloteo</span></label>
+            <label class="quiz-check"><input type="checkbox" checked><span class="form-label">Primer y segundo saque</span></label>
+            <label class="quiz-check"><input type="checkbox"><span class="form-label">Volea y subida a la red</span></label>
+            <label class="quiz-check"><input type="checkbox"><span class="form-label">Efectos (liftado / cortado)</span></label>
+          </div>
+          <div class="row-between" style="padding-top: 0.5rem;">
+            <button type="button" data-quiz-step="1" class="btn btn-outline">Anterior</button>
+            <button type="button" data-quiz-step="3" class="btn btn-primary">
+              <span>Siguiente paso</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="step-3" class="quiz-step stack hidden" style="gap: 1.25rem;">
+          <h1 class="title-lg">Competición y condición física</h1>
+          <label class="form-group">
+            <span class="form-label">Experiencia en competición</span>
+            <select id="q-comp" class="form-control">
+              <option value="1">Solo partidos amistosos</option>
+              <option value="2" selected>Torneos de escuelas o ligas del club</option>
+              <option value="3">Torneos federados FTCV / Pre-competición</option>
+            </select>
+          </label>
+          <label class="form-group">
+            <span class="form-label">Condición física en partidos de 90 min</span>
+            <select id="q-fit" class="form-control">
+              <option value="1">Me fatigo en peloteos largos</option>
+              <option value="2" selected>Aguanto bien un partido completo a ritmo medio</option>
+              <option value="3">Ritmo alto y desplazamientos exigentes sin problema</option>
+            </select>
+          </label>
+          <div class="row-between" style="padding-top: 0.5rem;">
+            <button type="button" data-quiz-step="2" class="btn btn-outline">Anterior</button>
+            <button type="button" data-quiz-finish class="btn btn-accent">Calcular mi nivel</button>
+          </div>
+        </section>
+
+        <section id="step-result" class="quiz-step quiz-result hidden">
+          <span class="quiz-badge"><span class="material-symbols-outlined" style="font-size: 34px;" aria-hidden="true">verified</span></span>
+          <div class="stack-sm">
+            <span class="text-sm fw-600" style="text-transform: uppercase; color: var(--primary);">Nivel calculado por la aplicación</span>
+            <h1 class="title-xl">Intermedio · 3.5</h1>
+            <p class="text-muted" style="max-width: 44ch;">
+              Ya puedes apuntarte a partidas abiertas y torneos acordes a tu nivel. Nuestros entrenadores podrán ajustarlo en pista cuando juegues.
+            </p>
+          </div>
+          <a href="perfil.html" class="btn btn-accent">
+            <span>Entrar al área personal</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </section>
+
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-compact">
+        <span class="footer-brand">Club de Tenis Morvedre · Corexa</span>
+        <span class="footer-text">Cuestionario de nivelación deportiva</span>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

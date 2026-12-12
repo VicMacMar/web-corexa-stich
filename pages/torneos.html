@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Torneos — Club de Tenis Morvedre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-icon"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span></span>
+          <span>
+            <span class="brand-title">Club de Tenis Morvedre</span>
+            <span class="brand-subtitle">Equipo Corexa</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a>
+          <a href="el-club.html">El club</a>
+          <a href="partidas.html">Partidas</a>
+          <a href="torneos.html" aria-current="page">Torneos</a>
+          <a href="transparencia.html">Transparencia</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="acceder.html" class="btn btn-header">
+            <span class="material-symbols-outlined" aria-hidden="true">person</span>
+            <span>Acceder</span>
+          </a>
+          <button type="button" class="nav-toggle" data-nav-toggle aria-label="Abrir menú" aria-expanded="false">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="row-wrap">
+              <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">star</span>Torneo destacado</span>
+              <span class="badge badge-success"><span class="material-symbols-outlined" aria-hidden="true">event_available</span>Inscripciones abiertas</span>
+            </div>
+            <h1 class="title-xl">Open Ciudad de Sagunto · Copa Corexa 2026</h1>
+            <p class="text-muted">
+              Torneo social y de escuelas en las 5 pistas rápidas de Internúcleos. Cuadro eliminatorio con fase de consolación y clasificación por niveles.
+            </p>
+            <div class="row-wrap" style="gap: 1.5rem;">
+              <span class="meta-item fw-600" style="color: var(--text);"><span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>19 – 28 Dic 2026</span>
+              <span class="meta-item fw-600" style="color: var(--text);"><span class="material-symbols-outlined" aria-hidden="true">group</span>26 / 32 plazas ocupadas</span>
+            </div>
+            <div class="row-wrap">
+              <button type="button" data-modal-open="modal-torneo-ok" class="btn btn-accent">
+                <span class="material-symbols-outlined" aria-hidden="true">how_to_reg</span><span>Inscribirme</span>
+              </button>
+              <a href="torneo-detalle.html" class="btn btn-outline-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">account_tree</span><span>Ver cuadro y detalles</span>
+              </a>
+              <a href="admin-torneos.html" class="link-action text-muted text-sm">
+                <span class="material-symbols-outlined" aria-hidden="true">admin_panel_settings</span><span>Gestión admin</span>
+              </a>
+            </div>
+          </div>
+          <img src="../img/pistas-club.jpg" alt="Open Ciudad de Sagunto Copa Corexa" class="hero-image" style="height: 320px;">
+        </div>
+      </section>
+
+      <section class="container stack" style="gap: 1.5rem;">
+        <div class="filter-bar">
+          <label class="form-group">
+            <span class="form-label">Estado</span>
+            <select class="form-control">
+              <option>Todos los estados</option>
+              <option>Próximos</option>
+              <option>En curso</option>
+              <option>Finalizados</option>
+            </select>
+          </label>
+          <label class="form-group">
+            <span class="form-label">Categoría</span>
+            <select class="form-control">
+              <option>Todas las categorías</option>
+              <option>Escuela Base</option>
+              <option>Escuela Pre-Competición</option>
+              <option>Escuela Adultos</option>
+            </select>
+          </label>
+          <label class="form-group">
+            <span class="form-label">Nivel</span>
+            <select class="form-control">
+              <option>Todos los niveles</option>
+              <option>Iniciación (1.5 - 2.5)</option>
+              <option>Intermedio (3.0 - 3.5)</option>
+              <option>Pre-competición / Corexa (4.0+)</option>
+            </select>
+          </label>
+          <button type="button" class="btn btn-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">filter_list</span><span>Filtrar torneos</span>
+          </button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-flush card-between card-hover">
+            <div>
+              <img src="../img/club-terraza.jpg" alt="Torneo Escuela Adultos" class="card-img">
+              <div class="card-body">
+                <div class="row-between">
+                  <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Intermedio · 3.0-3.5</span>
+                  <span class="badge badge-success"><span class="material-symbols-outlined" aria-hidden="true">upcoming</span>Próximo</span>
+                </div>
+                <h2 class="title-md">Torneo Social Escuela Adultos</h2>
+                <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>10 – 12 Ene 2027 · Tenis quick</p>
+                <div class="stack-sm">
+                  <div class="row-between text-xs text-muted fw-600"><span>Plazas ocupadas</span><span>12 / 16 parejas (75%)</span></div>
+                  <div class="progress-track"><div class="progress-fill" style="width: 75%;"></div></div>
+                </div>
+              </div>
+            </div>
+            <footer class="card-footer card-footer-pad">
+              <a href="torneo-detalle.html" class="link-action text-sm">Ver detalle</a>
+              <button type="button" data-modal-open="modal-torneo-ok" class="btn btn-accent btn-sm">Inscribirme</button>
+            </footer>
+          </article>
+
+          <article class="card card-flush card-between card-hover">
+            <div>
+              <img src="../img/pistas-club.jpg" alt="Torneo Pre-competición Corexa" class="card-img">
+              <div class="card-body">
+                <div class="row-between">
+                  <span class="badge badge-primary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Pre-competición · 4.0+</span>
+                  <span class="badge badge-warning"><span class="material-symbols-outlined" aria-hidden="true">play_circle</span>En curso</span>
+                </div>
+                <h2 class="title-md">Liga Pre-Competición Corexa</h2>
+                <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>01 – 22 Dic 2026 · Pistas 1-5</p>
+                <div class="stack-sm">
+                  <div class="row-between text-xs fw-600" style="color: var(--error);"><span>Cuadro completo</span><span>16 / 16 jugadores (100%)</span></div>
+                  <div class="progress-track"><div class="progress-fill progress-error" style="width: 100%;"></div></div>
+                </div>
+              </div>
+            </div>
+            <footer class="card-footer card-footer-pad">
+              <a href="torneo-detalle.html" class="link-action text-sm">Ver cuadro</a>
+              <button type="button" data-modal-open="modal-torneo-lleno" class="btn btn-muted btn-sm">Completo</button>
+            </footer>
+          </article>
+
+          <article class="card card-flush card-between card-hover">
+            <div>
+              <img src="../img/club-terraza.jpg" alt="Torneo Escuela Base" class="card-img">
+              <div class="card-body">
+                <div class="row-between">
+                  <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Escuela Base · 2.0</span>
+                  <span class="badge badge-muted"><span class="material-symbols-outlined" aria-hidden="true">task_alt</span>Finalizado</span>
+                </div>
+                <h2 class="title-md">Torneo Otoño Escuela Base</h2>
+                <p class="meta-item"><span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>14 – 16 Nov 2026 · Internúcleos</p>
+                <div class="stack-sm">
+                  <div class="row-between text-xs text-muted fw-600"><span>Participación final</span><span>24 / 24 jugadores (100%)</span></div>
+                  <div class="progress-track"><div class="progress-fill progress-success" style="width: 100%;"></div></div>
+                </div>
+              </div>
+            </div>
+            <footer class="card-footer card-footer-pad">
+              <a href="torneo-detalle.html" class="btn btn-outline-primary btn-sm btn-block">
+                <span class="material-symbols-outlined" aria-hidden="true">leaderboard</span><span>Ver resultados y clasificación</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <dialog id="modal-torneo-ok" class="modal">
+      <header class="modal-header">
+        <div class="row-wrap">
+          <span class="modal-icon modal-icon-success"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span></span>
+          <h2 class="title-md">Inscripción confirmada</h2>
+        </div>
+        <button type="button" data-modal-close aria-label="Cerrar" class="modal-close"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      </header>
+      <p class="modal-box modal-box-success">Tu plaza en el torneo ha quedado registrada. Puedes consultar el cuadro y tu primer horario desde tu área personal.</p>
+      <footer class="modal-footer">
+        <button type="button" data-modal-close class="btn btn-primary">Entendido</button>
+      </footer>
+    </dialog>
+
+    <dialog id="modal-torneo-lleno" class="modal">
+      <header class="modal-header">
+        <div class="row-wrap">
+          <span class="modal-icon modal-icon-error"><span class="material-symbols-outlined" aria-hidden="true">error</span></span>
+          <h2 class="title-md">Torneo completo</h2>
+        </div>
+        <button type="button" data-modal-close aria-label="Cerrar" class="modal-close"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      </header>
+      <p class="modal-box modal-box-error">Lo sentimos, todas las plazas para este torneo están cubiertas y el cuadro ya está en juego.</p>
+      <footer class="modal-footer">
+        <button type="button" data-modal-close class="btn btn-primary">Cerrar</button>
+      </footer>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <span class="footer-brand">Club de Tenis Morvedre</span>
+          <p class="footer-text">Av. del Abogado Fausto Caruana s/n · Polideportivo Municipal de Sagunto (Internúcleos), 46500 Sagunto.</p>
+          <p class="footer-text">Tel / WhatsApp: 619 139 212 · ctenismorvedre@gmail.com</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-heading">Acceso rápido</span>
+          <a href="el-club.html" class="footer-link">El club</a>
+          <a href="partidas.html" class="footer-link">Partidas abiertas</a>
+          <a href="torneos.html" class="footer-link">Ver torneos</a>
+          <a href="contacto.html" class="footer-link">Contacto</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-heading">Transparencia y normativa</span>
+          <a href="transparencia.html" class="footer-link">Portal de Transparencia</a>
+          <a href="transparencia.html#documentos" class="footer-link">Cuentas anuales y subvenciones</a>
+          <a href="acceder.html" class="footer-link">Área personal</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

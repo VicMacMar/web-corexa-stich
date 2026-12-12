@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Torneos (Admin) — Club de Tenis Morvedre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-icon"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span></span>
+          <span>
+            <span class="brand-title">Club de Tenis Morvedre</span>
+            <span class="brand-subtitle">Equipo Corexa</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a>
+          <a href="el-club.html">El club</a>
+          <a href="partidas.html">Partidas</a>
+          <a href="torneos.html" aria-current="page">Torneos</a>
+          <a href="transparencia.html">Transparencia</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="perfil.html" class="btn btn-secondary">
+            <span class="material-symbols-outlined" aria-hidden="true">admin_panel_settings</span><span>Admin</span>
+          </a>
+          <button type="button" class="nav-toggle" data-nav-toggle aria-label="Abrir menú" aria-expanded="false">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content main-padded" style="gap: 2rem;">
+
+      <div class="stack-sm">
+        <a href="torneos.html" class="link-action" style="min-height: auto;">
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span><span>Volver a Torneos</span>
+        </a>
+        <h1 class="title-xl">Gestión de Torneos (Administrador)</h1>
+      </div>
+
+      <section class="grid-3">
+        <article class="card card-hover kpi-card">
+          <span class="kpi-icon" style="background-color: var(--primary-light); color: #001c3b;"><span class="material-symbols-outlined" aria-hidden="true">emoji_events</span></span>
+          <div><p class="text-sm text-muted">Torneos activos</p><p class="kpi-value" style="color: var(--primary);">3</p></div>
+        </article>
+
+        <article class="card card-hover kpi-card">
+          <span class="kpi-icon" style="background-color: var(--secondary);"><span class="material-symbols-outlined" aria-hidden="true">group</span></span>
+          <div><p class="text-sm text-muted">Total inscritos</p><p class="kpi-value">54</p></div>
+        </article>
+
+        <article class="card card-hover kpi-card">
+          <span class="kpi-icon" style="background-color: var(--accent-light); color: #5a1c00;"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span></span>
+          <div><p class="text-sm text-muted">Próximos partidos</p><p class="kpi-value" style="color: var(--accent);">8</p></div>
+        </article>
+      </section>
+
+      <section class="split-5-7">
+        <form class="card stack">
+          <h2 class="title-lg">Crear nuevo torneo</h2>
+          <label class="form-group">
+            <span class="form-label">Nombre del torneo</span>
+            <input type="text" placeholder="Ej. Torneo Primavera Corexa 2027" class="form-control">
+          </label>
+          <div class="grid-2" style="gap: 0.75rem;">
+            <label class="form-group"><span class="form-label">Fecha inicio</span><input type="date" value="2027-02-06" class="form-control"></label>
+            <label class="form-group"><span class="form-label">Plazas máximas</span><input type="number" value="32" class="form-control"></label>
+          </div>
+          <div class="grid-2" style="gap: 0.75rem;">
+            <label class="form-group">
+              <span class="form-label">Categoría</span>
+              <select class="form-control"><option>Escuela Adultos</option><option>Escuela Base</option><option>Pre-Competición</option></select>
+            </label>
+            <label class="form-group">
+              <span class="form-label">Nivel</span>
+              <select class="form-control"><option>Intermedio (3.0 - 3.5)</option><option>Iniciación (1.5 - 2.5)</option><option>Avanzado (4.0+)</option></select>
+            </label>
+          </div>
+          <button type="button" data-modal-open="modal-admin-ok" class="btn btn-accent btn-block">Publicar torneo</button>
+        </form>
+
+        <article class="card">
+          <h2 class="title-lg">Torneos existentes y acciones</h2>
+          <div class="divide-list">
+            <div class="stack" style="gap: 0.75rem;">
+              <div class="row-between">
+                <div>
+                  <h3 class="title-md">Open Ciudad de Sagunto · Corexa 2026</h3>
+                  <p class="text-sm text-muted">19 – 28 Dic 2026 · 26 / 32 inscritos</p>
+                </div>
+                <span class="badge badge-success"><span class="material-symbols-outlined" aria-hidden="true">event_available</span>Abierto</span>
+              </div>
+              <div class="row-wrap">
+                <button type="button" class="btn btn-outline btn-sm"><span class="material-symbols-outlined" aria-hidden="true">group</span>Ver inscritos</button>
+                <button type="button" class="btn btn-outline-primary btn-sm"><span class="material-symbols-outlined" aria-hidden="true">account_tree</span>Generar cuadro</button>
+                <button type="button" data-modal-open="modal-resultados" class="btn btn-primary btn-sm"><span class="material-symbols-outlined" aria-hidden="true">edit_note</span>Introducir resultados</button>
+              </div>
+            </div>
+
+            <div class="stack" style="gap: 0.75rem;">
+              <div class="row-between">
+                <div>
+                  <h3 class="title-md">Liga Pre-Competición Corexa</h3>
+                  <p class="text-sm text-muted">01 – 22 Dic 2026 · 16 / 16 inscritos</p>
+                </div>
+                <span class="badge badge-warning"><span class="material-symbols-outlined" aria-hidden="true">play_circle</span>En curso</span>
+              </div>
+              <div class="row-wrap">
+                <button type="button" class="btn btn-outline btn-sm"><span class="material-symbols-outlined" aria-hidden="true">group</span>Ver inscritos</button>
+                <button type="button" data-modal-open="modal-resultados" class="btn btn-primary btn-sm"><span class="material-symbols-outlined" aria-hidden="true">edit_note</span>Introducir resultados</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <dialog id="modal-admin-ok" class="modal">
+      <h2 class="title-md" style="margin-bottom: 0.75rem;">Torneo creado</h2>
+      <p class="modal-box modal-box-success">El nuevo torneo ya está publicado en la sección de Torneos.</p>
+      <button type="button" data-modal-close class="btn btn-primary btn-block">Aceptar</button>
+    </dialog>
+
+    <dialog id="modal-resultados" class="modal">
+      <h2 class="title-md" style="margin-bottom: 0.75rem;">Introducir resultado</h2>
+      <div class="stack" style="margin-bottom: 1.25rem;">
+        <p class="text-sm fw-600">L. Serrano vs P. Mendoza</p>
+        <input type="text" placeholder="Ej. 6-4, 7-5" class="form-control">
+      </div>
+      <div class="modal-footer">
+        <button type="button" data-modal-close class="btn btn-outline">Cancelar</button>
+        <button type="button" data-modal-close class="btn btn-accent">Guardar resultado</button>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container footer-compact">
+        <span class="footer-brand">Club de Tenis Morvedre · Corexa</span>
+        <span class="footer-text">Panel de gestión de torneos</span>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

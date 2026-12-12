@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área personal y gestión — Club de Tenis Morvedre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-icon"><span class="material-symbols-outlined" aria-hidden="true">sports_tennis</span></span>
+          <span>
+            <span class="brand-title">Club de Tenis Morvedre</span>
+            <span class="brand-subtitle">Equipo Corexa</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a>
+          <a href="el-club.html">El club</a>
+          <a href="partidas.html">Partidas</a>
+          <a href="torneos.html">Torneos</a>
+          <a href="transparencia.html">Transparencia</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="perfil.html" class="btn btn-secondary">
+            <span class="material-symbols-outlined" aria-hidden="true">person</span><span>Área personal</span>
+          </a>
+          <button type="button" class="nav-toggle" data-nav-toggle aria-label="Abrir menú" aria-expanded="false">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content main-padded" style="gap: 2rem;">
+
+      <div class="stack-sm">
+        <h1 class="title-xl">Área personal</h1>
+        <p class="text-muted">Consulta tus inscripciones a partidas y torneos, revisa tu nivel de juego o accede a las vistas de gestión.</p>
+      </div>
+
+      <div role="tablist" class="tabs">
+        <button type="button" role="tab" aria-selected="true" data-tab-target="tab-perfil" class="tab-btn is-active">Mi perfil y reservas</button>
+        <button type="button" role="tab" aria-selected="false" data-tab-target="tab-nivel" class="tab-btn">Mi nivel</button>
+        <button type="button" role="tab" aria-selected="false" data-tab-target="tab-profesor" class="tab-btn">Vista de profesor</button>
+        <button type="button" role="tab" aria-selected="false" data-tab-target="tab-admin" class="tab-btn">Panel de administración</button>
+      </div>
+
+      <!-- TAB 1 -->
+      <section id="tab-perfil" class="tab-panel split-4-8">
+        <article class="card card-hover">
+          <div class="row-wrap">
+            <span class="avatar-initials">CM</span>
+            <div>
+              <h2 class="title-md">Carlos Martínez</h2>
+              <p class="text-sm text-muted">Socio #0342 · carlos@correo.es</p>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span class="text-sm text-muted">Nivel actual</span>
+            <span class="badge badge-secondary"><span class="material-symbols-outlined" aria-hidden="true">signal_cellular_alt</span>Intermedio · 3.5</span>
+          </div>
+          <a href="acceder.html" class="text-xs fw-600" style="color: var(--error);">Cerrar sesión</a>
+        </article>
+
+        <article class="card">
+          <h2 class="title-lg">Mis partidas y torneos apuntados</h2>
+          <div class="divide-list">
+            <div class="row-between">
+              <div>
+                <p class="fw-600">Open Ciudad de Sagunto · Copa Corexa (Torneo)</p>
+                <p class="text-sm text-muted">19 – 28 Dic 2026 · Pistas Internúcleos</p>
+              </div>
+              <span class="badge badge-success"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>Inscrito</span>
+            </div>
+
+            <div class="row-between">
+              <div>
+                <p class="fw-600">Dobles tarde Internúcleos (Partida abierta)</p>
+                <p class="text-sm text-muted">Sáb, 14 Dic · 18:00 - 19:30 · Pista 2</p>
+              </div>
+              <span class="badge badge-warning"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>Falta 1 jugador</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- TAB 2 -->
+      <section id="tab-nivel" class="tab-panel split-5-7 hidden">
+        <article class="card">
+          <span class="text-xs fw-600" style="text-transform: uppercase; color: var(--primary);">Nivel calculado y validado</span>
+          <h2 class="title-xl">Intermedio · 3.5</h2>
+          <p class="text-muted">Calculado automáticamente según tu cuestionario inicial. Puedes repetirlo si tu nivel ha cambiado.</p>
+          <a href="cuestionario-nivel.html" class="btn btn-accent">
+            <span class="material-symbols-outlined" aria-hidden="true">refresh</span><span>Actualizar cuestionario</span>
+          </a>
+        </article>
+
+        <article class="card">
+          <h3 class="title-md">Tus respuestas registradas</h3>
+          <dl>
+            <div class="dl-row"><dt class="text-muted">Años jugando</dt><dd class="form-label">Entre 1 y 4 años</dd></div>
+            <div class="dl-row"><dt class="text-muted">Frecuencia semanal</dt><dd class="form-label">1-2 veces por semana</dd></div>
+            <div class="dl-row"><dt class="text-muted">Golpes que domina</dt><dd class="form-label">Derecha, revés y 1º/2º saque</dd></div>
+            <div class="dl-row"><dt class="text-muted">Experiencia en competición</dt><dd class="form-label">Torneos de escuelas del club</dd></div>
+          </dl>
+        </article>
+      </section>
+
+      <!-- TAB 3 -->
+      <section id="tab-profesor" class="tab-panel stack hidden" style="gap: 1.5rem;">
+        <div class="section-header" style="margin-bottom: 0;">
+          <div class="stack-sm">
+            <h2 class="title-lg">Vista de profesor — Alumnos y Emparejamientos</h2>
+            <p class="text-muted">Consulta el nivel de tus alumnos de escuela y valida ajustes en pista.</p>
+          </div>
+          <button type="button" class="btn btn-accent">Emparejar partida</button>
+        </div>
+
+        <div class="card card-flush table-wrap">
+          <table class="data-table">
+            <thead class="is-muted">
+              <tr><th>Alumno</th><th>Escuela / Grupo</th><th>Nivel actual</th><th>Acción</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lucía Serrano</td>
+                <td class="text-sm text-muted">Escuela Adultos</td>
+                <td><span class="badge badge-secondary">Intermedio · 3.5</span></td>
+                <td><button type="button" class="link-btn text-sm">Ajustar nivel</button></td>
+              </tr>
+              <tr>
+                <td>Marcos Beltrán</td>
+                <td class="text-sm text-muted">Pre-Competición Corexa</td>
+                <td><span class="badge badge-primary">Competición · 4.5</span></td>
+                <td><button type="button" class="link-btn text-sm">Invitar a entreno</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 4 -->
+      <section id="tab-admin" class="tab-panel stack hidden" style="gap: 1.5rem;">
+        <div class="grid-3">
+          <article class="card"><p class="text-sm text-muted">Torneos activos</p><p class="kpi-value" style="color: var(--primary);">3</p></article>
+          <article class="card"><p class="text-sm text-muted">Partidas abiertas activas</p><p class="kpi-value">6</p></article>
+          <article class="card"><p class="text-sm text-muted">Documentos transparencia</p><p class="kpi-value" style="color: var(--success);">Al día</p></article>
+        </div>
+
+        <div class="card row-wrap">
+          <a href="admin-torneos.html" class="btn btn-primary">Gestionar torneos</a>
+          <button type="button" class="btn btn-outline-primary">Subir documento Transparencia</button>
+          <button type="button" class="btn btn-outline">Revisar altas de socios</button>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-compact">
+        <span class="footer-brand">Club de Tenis Morvedre · Corexa</span>
+        <span class="footer-text">Tel / WhatsApp: 619 139 212 · ctenismorvedre@gmail.com</span>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
